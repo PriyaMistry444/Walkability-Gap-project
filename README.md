@@ -2,7 +2,7 @@
 
 > Walk Score gives you a number. Google Maps gives you a route. Neither tells you whether the walk is **actually pleasant**.
 
-Walkability Gap computes a **route-specific pedestrian quality score** for any two addresses — measuring shade, sidewalk continuity, street lighting, safety, noise, and terrain, not just distance.
+Walkability Gap computes a **route-specific pedestrian quality score** for any two addresses, measuring shade, sidewalk continuity, street lighting, safety, noise, and terrain, not just distance.
 
 ---
 
