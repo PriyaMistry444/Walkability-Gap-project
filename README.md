@@ -1,5 +1,7 @@
 # 🚶 Walkability Gap: What Google Maps Doesn't Tell You About Walking
 
+**🔗 Live demo: [walkability-gap-project.streamlit.app](https://walkability-gap-project-oaobftnoejh4xtv9ludjka.streamlit.app/)**
+
 > Walk Score gives you a number. Google Maps gives you a route. Neither tells you whether the walk is **actually pleasant**.
 
 Walkability Gap computes a **route-specific pedestrian quality score** for any two addresses, measuring shade, sidewalk continuity, street lighting, safety, noise, and terrain, not just distance.
